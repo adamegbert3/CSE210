@@ -1,0 +1,5 @@
+50
+11/30/2026 3:55:34 PM
+Simple Goal:  do it  | Description:do | Points: 50 | Completed: True
+Eternal Goal:  read  | Description:read it | Points: 100 | Completed: False
+Checklist Goal:  shopping  | Description:shop | Points: 50 | Completed: 0/9 | Bonus Points: 100

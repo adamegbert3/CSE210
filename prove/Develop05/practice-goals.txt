@@ -1,0 +1,4 @@
+150
+Simple Goal:   be nice   | Description:be nicer | Points: 50 | Completed: True
+Eternal Goal:   read scriptures   | Description:read a chapter a day | Points: 10 | Completed: False
+Checklist Goal:   trash   | Description:take it out | Points: 15 | Completed: 2/3 | Bonus Points: 50
