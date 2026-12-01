@@ -171,11 +171,6 @@ public void CreateGoal()
 
     }
 
-public void MarkGoalComplete()
-    {
-        
-    }
-
 public void DateLastCompleted()
     {
         if (_lastCompletedGoal == DateTime.MinValue)
