@@ -1,9 +1,14 @@
-public class OutdoorGathering
+public class OutdoorGathering : Event
 {
     private string _weatherForecast;
 
+    public OutdoorGathering(string weatherForecast, string title, string description, DateTime date, DateTime time, Address address) : base( title, description, date, time, address)
+    {
+        _weatherForecast = weatherForecast;
+    }
+
     public string DetailsWithWeather()
     {
-        
+        return $"Outdoor Gathering:\nDetails: {StandardDetails()}\nWeather: {_weatherForecast}";
     }
 }
