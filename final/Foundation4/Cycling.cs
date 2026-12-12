@@ -1,17 +1,27 @@
-public class Cycling
+public class Cycling : Activity
 {
-    private int _speed;
+    private double _speed;
 
-    public int Distance()
+    public Cycling (double speed, DateTime date, int minsActivity) : base (date, minsActivity)
     {
-        
+        _speed = speed;
     }
-    public int Speed()
+
+    public override double Distance()
     {
-        
+        return (GetMinutes() / 60.0) * _speed;
     }
-    public int Pace()
+    public override double Speed()
     {
-        
+        return _speed;
+    }
+    public override double Pace()
+    {
+        return 60.0 / _speed;
+    }
+
+    public override string GetActivityType()
+    {
+        return "Cycling";
     }
 }
