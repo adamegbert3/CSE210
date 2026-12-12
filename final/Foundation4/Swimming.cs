@@ -1,17 +1,26 @@
-public class Swimming
+public class Swimming : Activity
 {
     private int _laps;
 
-    public int Distance()
+    public Swimming (int laps, DateTime date, int minsActivity) : base (date, minsActivity)
     {
-        
+        _laps = laps;
     }
-    public int Speed()
+
+    public override double Distance()
     {
-        
+        return _laps * 50 / 1000.0 * 0.62;
     }
-    public int Pace()
+    public override double Speed()
     {
-        
+        return Distance() / GetMinutes() * 60.0;
+    }
+    public override double Pace()
+    {
+        return GetMinutes() / Distance();
+    }
+    public override string GetActivityType()
+    {
+        return "Swimming";
     }
 }
