@@ -19,6 +19,6 @@ public class Address
 
     public string CompleteAddress()
     {
-        return $"Street: {_streetAddress} \n City: {_city} State: {_state} \n Country: {_country} \n Zip Code: {_zipCode}";
+        return $"Street: {_streetAddress} \nCity: {_city} \nState: {_state} \nCountry: {_country} \nZip Code: {_zipCode}";
     }
 }

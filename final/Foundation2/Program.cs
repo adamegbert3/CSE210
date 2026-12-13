@@ -4,7 +4,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello Foundation2 World!");
 
         Address addressBYUI = new Address("525 S Center St", "Rexburg", "ID", "USA");
 
@@ -21,12 +20,6 @@ class Program
         Console.WriteLine($"Calculate Cost: {orderBYUI.CalculateCost()}");
 
 
-
-
-
-
-
-
         Address addresscarwash = new Address("450 Overland Ave", "Burley", "BC", "Canada");
 
         Customer customercarwash = new Customer("carwash", addresscarwash);
@@ -37,12 +30,8 @@ class Program
 
         Order ordercarwash = new Order(productstoo, customercarwash);
 
-        Console.WriteLine($"Packing Label: {ordercarwash.PackingLabel()}");
+        Console.WriteLine($"\n\n\n\nPacking Label: {ordercarwash.PackingLabel()}");
         Console.WriteLine($"Shipping Label: {ordercarwash.ShippingLabel()}");
         Console.WriteLine($"Calculate Cost: {ordercarwash.CalculateCost()}");
-
-
-
-
     }
 }

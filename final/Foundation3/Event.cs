@@ -26,6 +26,6 @@ public class Event
     
     public string ShortDetails(string _eventType)
     {
-        return $"\n\n{_eventType}:\nTitle: {_eventTitle}\nDate: {_eventDate:MMMM d yyyy}";
+        return $"\n\n{_eventType}:\nTitle: {_eventTitle}\nDate: {_eventDate:MMMM d yyyy}\n";
     }
 }

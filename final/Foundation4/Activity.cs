@@ -35,7 +35,7 @@ public class Activity
 
     public string GetSummary()
     {
-        return $"Name: {GetActivityType()}\nDate: {_date:MMMM d yyyy}\nMinutes: {GetMinutes()}\nDistance: {Distance():F1} mi\nSpeed: {Speed():F1} mph\nPace: {Pace():F1} min per mi";
+        return $"Name: {GetActivityType()}\nDate: {_date:dd MMM yyyy}\nMinutes: {GetMinutes()}\nDistance: {Distance():F1} mi\nSpeed: {Speed():F1} mph\nPace: {Pace():F1} min per mi";
     }
 
 

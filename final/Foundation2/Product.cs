@@ -4,6 +4,7 @@ public class Product
 
     private int _productId;
 
+    // price per unit
     private decimal _ppu;
 
     private int _quantity;

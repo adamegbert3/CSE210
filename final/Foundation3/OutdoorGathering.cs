@@ -9,6 +9,6 @@ public class OutdoorGathering : Event
 
     public string DetailsWithWeather()
     {
-        return $"Outdoor Gathering:\nDetails: {StandardDetails()}\nWeather: {_weatherForecast}";
+        return $"\n\n\n\n FULL DETAILS: \nOutdoor Gathering:\nDetails: {StandardDetails()}\nWeather: {_weatherForecast}";
     }
 }

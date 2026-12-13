@@ -18,6 +18,6 @@ public class Lecture : Event
 
     public string DetailsWithSpeakerCapacity()
     {
-        return $"Lecture:\nDetails: {StandardDetails()}\nSpeaker: {_lectureSpeaker}\nCapacity: {_lectureCapacity}";
+        return $"\n\n\n\n FULL DETAILS: \nLecture:\nDetails: {StandardDetails()}\nSpeaker: {_lectureSpeaker}\nCapacity: {_lectureCapacity}";
     }
 }

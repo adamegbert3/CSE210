@@ -9,6 +9,6 @@ public class Reception : Event
 
     public string DetailsWithEmail()
     {
-        return $"Reception:\nDetails: {StandardDetails()}\nRSVP Email: {_rsvpEmail}";
+        return $"\n\n\n\n FULL DETAILS: \nReception:\nDetails: {StandardDetails()}\nRSVP Email: {_rsvpEmail}";
     }
 }

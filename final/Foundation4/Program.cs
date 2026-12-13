@@ -4,8 +4,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello Foundation4 World!");
-
         Running running = new Running(20, new DateTime(1776, 3, 1), 93);
 
         Swimming swimming = new Swimming(6, new DateTime(2040, 2, 3), 24);
