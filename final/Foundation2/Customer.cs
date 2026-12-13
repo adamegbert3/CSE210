@@ -15,7 +15,6 @@ public class Customer
         return _personAddress.IsInUSA();
     }
 
-
     public string GetName()
     {
         return _personName;
@@ -25,6 +24,4 @@ public class Customer
     {
         return _personAddress.CompleteAddress();
     }
-
-
 }

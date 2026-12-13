@@ -15,6 +15,7 @@ public class Video
         _length = length;
         _comments = new List<Comment>();
     }
+    
     public int GetCommentNum()
     {
         return _comments.Count;
